@@ -1,6 +1,8 @@
 # Service Request Management System
 
-Live Demo - https://service-request-manager.netlify.app
+**[Launch the live application](https://service-request-manager.netlify.app/)** · [Professional portfolio](https://vaibhavvdighe.github.io/)
+
+Independent portfolio project: I built the frontend, REST API, database persistence and workflow validation. The deployed application demonstrates the complete request lifecycle. Use fictional test data only; do not enter personal or confidential information.
 
 A full-stack service management application built with Java, Spring Boot, React, and PostgreSQL for managing service requests, technician assignments, priorities, and request workflows.
 
@@ -280,4 +282,4 @@ Potential enhancements include:
 - Request comments and activity history
 - Reporting and analytics
 - Docker containerization
-- Cloud deployment
+- More comprehensive deployment monitoring and automated release checks
